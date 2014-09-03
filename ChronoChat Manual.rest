@@ -1,6 +1,12 @@
-**Step 0**: Before open ChronoChat, make sure `ndnd-tlv`_ is running on your machine.
+**Step 0**: Before open ChronoChat, make sure `nfd`_ is running on your machine.
 
-.. _ndnd-tlv: https://github.com/named-data/ndnd-tlv
+.. _nfd: http://named-data.net/doc/NFD/current/
+
+When ``nfd`` is running, you need to connect to a NDN hub, e.g., spurs.cs.ucla.edu
+
+::
+
+   $ nfdc register ndn:/ udp://spurs.cs.ucla.edu
 
 If you have installed ChronoChat before, you need to clean up previous configurations
 
