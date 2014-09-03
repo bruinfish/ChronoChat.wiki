@@ -21,6 +21,7 @@ If you have installed ChronoChat before, you need to clean up previous configura
 **Step 2**: If it is your first time of running ChronoChat App, you need to initialize the setting of ChronoChat. Click the tray icon -> select **Settings**:
 
 .. image:: https://raw.githubusercontent.com/bruinfish/Materials/master/pic/setting-action.png
+   :scale: 50 %
 
 You should see a setting dialog as:
 
