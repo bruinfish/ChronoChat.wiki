@@ -21,17 +21,20 @@ If you have installed ChronoChat before, you need to clean up previous configura
 **Step 2**: If it is your first time of running ChronoChat App, you need to initialize the setting of ChronoChat. Click the tray icon -> select **Settings**:
 
 .. image:: https://raw.githubusercontent.com/bruinfish/Materials/master/pic/setting-action.png
-   :height: 200px
 
 You should see a setting dialog as:
 
 .. image:: https://raw.githubusercontent.com/bruinfish/Materials/master/pic/setting-dialog-1.png
 
-The **Identity** and **nick** in the dialog is created by default. You can specify your own identity (or namespace) and nick name as below. ChronoChat will initialize the other settings for you (such as creating certificate).
+The **Identity** and **nick** in the dialog is created by default. You can specify your own identity (or namespace) and nick name as below. ChronoChat will initialize the other settings for you (such as creating certificate). Chronochat will also detect the routable prefix that are provided by the NDN hub. If the NDN hub does not provide such information, ChronoChat will take ``/private/local`` as the temporary prefix. If you can figure out the routable prefix of the NDN hub from some other channel, you can configure it in the setting dialog.
 
 .. image:: https://raw.githubusercontent.com/bruinfish/Materials/master/pic/setting-dialog-2.png
 
 Once you have set up your identity and nick, ChronoChat will remember them, you do not have to configure them when you open ChronoChat again.
+
+**Step 3**: Now, you can either discover ongoing chatroom by clicking tray icon -> select **Ongoing Chatroom**.
+
+.. image:: https://raw.githubusercontent.com/bruinfish/Materials/master/pic/discovery-1.png 
 
 **Step 3**: Now, you can create a chatroom: click tray icon -> select **Start new chat**.
 
