@@ -32,11 +32,15 @@ The **Identity** and **nick** in the dialog is created by default. You can speci
 
 Once you have set up your identity and nick, ChronoChat will remember them, you do not have to configure them when you open ChronoChat again.
 
-**Step 3**: Now, you can either discover ongoing chatroom by clicking tray icon -> select **Ongoing Chatroom**.
+**Step 3**: Now, you can either discover ongoing chatroom by clicking tray icon -> select **Ongoing Chatrooms**.
 
 .. image:: https://raw.githubusercontent.com/bruinfish/Materials/master/pic/discovery-1.png 
 
-**Step 3**: Now, you can create a chatroom: click tray icon -> select **Start new chat**.
+ChronoChat will automatically collect a list of ongoing chatrooms. And you can select one of them to join.
+
+.. image:: https://raw.githubusercontent.com/bruinfish/Materials/master/pic/discovery-2.png 
+
+**Step 4**: Or, you can create a chatroom: click tray icon -> select **Start new chat**.
 
 .. image:: https://raw.githubusercontent.com/bruinfish/Materials/master/pic/start-chat-action.png 
 
@@ -48,10 +52,6 @@ By default, ChronoChat will generate a random name to avoid name conflicts. But 
 
 .. image:: https://raw.githubusercontent.com/bruinfish/Materials/master/pic/start-chat-dialog-2.png
 
-You may also notice a checkbox **with security**. **DO NOT** check it if you want to create a chatroom without any security support (security requires more infrastructure supports which do not exist for now).
-
-.. image:: https://raw.githubusercontent.com/bruinfish/Materials/master/pic/start-chat-dialog-3.png
-
 Just click **OK**, and you can chat with others in the chatroom through the chatroom window:
 
 .. image:: https://raw.githubusercontent.com/bruinfish/Materials/master/pic/chat-dialog-2.png
@@ -60,9 +60,12 @@ You may see a chatroom window with some warning in red:
 
 .. image:: https://raw.githubusercontent.com/bruinfish/Materials/master/pic/chat-dialog-1.png
 
-The warning means that ChronoChat cannot get a local prefix for routing.
-(Note, no connection to the local hub may also cause the problem, to solve this problem, please use command ``ndndc``)
+The warning means that ChronoChat is using ``/private/local`` as "routable prefix".
+(Note, no connection to the NDN hub may also cause the problem, to solve this problem, please use command ``nfdc``)
 To solve this problem, you can update the local prefix: click tray icon -> select **Update local prefix**.
 
-
 .. image:: https://raw.githubusercontent.com/bruinfish/Materials/master/pic/update-prefix-action.png
+
+or change the settings if you know the routable prefix that is supported by the NDN hub: click tray icon -> select **Setting**.
+
+.. image:: https://raw.githubusercontent.com/bruinfish/Materials/master/pic/setting-dialog-2.png
