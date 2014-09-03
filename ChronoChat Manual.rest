@@ -66,6 +66,7 @@ To solve this problem, you can update the local prefix: click tray icon -> selec
 
 .. image:: https://raw.githubusercontent.com/bruinfish/Materials/master/pic/update-prefix-action.png
 
-or change the settings if you know the routable prefix that is supported by the NDN hub: click tray icon -> select **Setting**.
+or change the settings if you know the routable prefix that is supported by the NDN hub: click tray icon -> select **Settings**.
 
+.. image:: https://raw.githubusercontent.com/bruinfish/Materials/master/pic/setting-action.png
 .. image:: https://raw.githubusercontent.com/bruinfish/Materials/master/pic/setting-dialog-2.png
