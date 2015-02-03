@@ -32,11 +32,11 @@ The **Identity** and **nick** in the dialog is created by default. You can speci
 
 Once you have set up your identity and nick, ChronoChat will remember them, you do not have to configure them when you open ChronoChat again.
 
-**Step 3**: Now, you can either discover ongoing chatroom by clicking tray icon -> select **Ongoing Chatrooms**.
+**Step 3**: Now, you can either discover ongoing chatroom by clicking tray icon -> select **Chatroom Discovery**.
 
 .. image:: https://raw.githubusercontent.com/bruinfish/Materials/master/pic/discovery-1.png 
 
-ChronoChat will automatically collect a list of ongoing chatrooms. And you can select one of them to join.
+ChronoChat will automatically collect a list of ongoing chatrooms. And you can select one of them, and solicit invitation from one of the existing members.
 
 .. image:: https://raw.githubusercontent.com/bruinfish/Materials/master/pic/discovery-2.png 
 
